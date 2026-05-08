@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: dim_vendors
+    description: "Dimension table for taxi vendors"
+    columns:
+      - name: vendor_id
+        description: "Unique identifier for each taxi vendor"
+      - name: vendor_name
+        description: "Name of the taxi vendor"
+      - name: vendor_category
+        description: "Category of the taxi vendor (e.g., 'Yellow', 'Green')"
+      - name: vendor_description
+        description: "Detailed description of the taxi vendor"

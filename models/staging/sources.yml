@@ -1,0 +1,27 @@
+version: 2
+
+# DuckDB Setup 
+
+sources: 
+  - name: raw_data
+    description: "Raw data sources for NYC taxi rides"
+    database: taxi_rides_ny # For Bigquery it needs to match the project ID
+    schema: prod  # For Bigquery it needs to match the dataset name
+    tables: 
+      - name: yellow_tripdata 
+      - name: green_tripdata 
+        description: "Raw Green taxi trip data for NYC"
+        columns:
+          - name: vendorid
+            description: | 
+              A code indicating the provider associated with the trip record.
+                1 = Creative Mobile Technologies, LLC
+                2 = VeriFone Inc.
+                4 = Lyft, Inc.
+            data_type: integer
+            meta:
+              pii: false
+              ownership: "data_team"
+              importance: "high"
+              formatting: none
+

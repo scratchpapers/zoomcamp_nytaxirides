@@ -1,0 +1,9 @@
+
+target/
+dbt_packages/
+logs/
+
+# Data directory
+data/
+dbt_internal_packages/
+taxi_rides_ny.duckdb
